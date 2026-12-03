@@ -2,7 +2,9 @@
 
 A third-person open-town action game set in Cowes, Isle of Wight. It runs in the browser as a single HTML file using Three.js (r128, loaded from cdnjs).
 
-Open `index.html` in a browser (or serve the folder), then press play. It works with keyboard and mouse, and with touch controls on phones and tablets.
+**Play it now: https://granny-theft-auto.vercel.app**
+
+Or open `index.html` in a browser (or serve the folder), then press play. It works with keyboard and mouse, and with touch controls on phones and tablets.
 
 ## Missions
 1. **Wheels of Fortune**: steal the mobility scooter on the Parade.
